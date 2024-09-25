@@ -7,4 +7,4 @@ Welcome to the funwithvcs wiki!
 
 
 
-(Informationenseite)[/Informationen]
+[[Informationen]]
